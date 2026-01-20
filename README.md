@@ -70,7 +70,7 @@ This dashboard addresses these challenges by serving as a single source of truth
 - Active Employees
 - Average Employee Age  
 
-<img src="screenshots/KPIs.png" alt="Patient Details" width="300">
+<img src="screenshots/KPIs.png" alt="Patient Details" width="800">
 
 ---
 
@@ -78,7 +78,7 @@ This dashboard addresses these challenges by serving as a single source of truth
 
 Highlights departmental contribution to overall attrition and enables focused workforce interventions.
 
-<img src="screenshots/Attrition by Department.png" alt="Patient Details" width="800">
+<img src="screenshots/Attrition by Department.png" alt="Patient Details" width="400">
 
 ---
 
@@ -86,28 +86,28 @@ Highlights departmental contribution to overall attrition and enables focused wo
 
 Provides insight into how educational background correlates with employee exits.
 
-<img src="screenshots/Attrition by Education Field.png" alt="Patient Details" width="800">
+<img src="screenshots/Attrition by Education Field.png" alt="Patient Details" width="400">
 ---
 
 ### 🔹 Workforce Demographics (Age & Gender)
 
 Breaks down employee distribution across age groups with gender-level visibility.
 
-<img src="screenshots/No. of Employees by Age Group.png" alt="Patient Details" width="800">
+<img src="screenshots/No. of Employees by Age Group.png" alt="Patient Details" width="400">
 ---
 
 ### 🔹 Job Satisfaction by Role
 
 Displays satisfaction rating patterns across roles to support targeted engagement strategies.
 
-<img src="screenshots/Job Satisfaction Score.png" alt="Patient Details" width="800">
+<img src="screenshots/Job Satisfaction Score.png" alt="Patient Details" width="400">
 --- 
 
 ### 🔹 Attrition Rate by Gender & Age Group
 
 Helps identify high-risk demographic segments by combining age and gender perspectives.
 
-<img src="screenshots/Attrition Rate by Gender for Different Age Groups.png" alt="Patient Details" width="800">
+<img src="screenshots/Attrition Rate by Gender for Different Age Groups.png" alt="Patient Details" width="500">
 ---
 
 ## 📈 Executive Insights
