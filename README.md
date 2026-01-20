@@ -11,7 +11,7 @@ This project is a **personal Power BI portfolio dashboard**, inspired by the **D
 
 ### 📊 Dashboard Overview
 
-<img src="Dashboard.png" alt="Main Dashboard" width="800">
+<img src="Dashboard.png" alt="Main Dashboard" width="1200">
 
 ## 🎯 Problem Statement
 HR teams often lack a single, unified view to:
